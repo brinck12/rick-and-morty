@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0px !important; /* muszáj ide az important mert valami felülírta */
+  background-color: #f4f4f9;
+  color: #333;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  padding: 20px;
+}
+
+h1,
+h2 {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+h1 {
+  color: #08060d;
+  font-size: 56px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* tabletek meg ilyesmik */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 36px !important;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
